@@ -2,4 +2,4 @@
 just = "1.59.0"
 lua-language-server = "3.19.4"
 neovim = "0.12.7"
-stylua = "2.6.0"
+stylua = "2.7.0"
